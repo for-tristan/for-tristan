@@ -1,7 +1,10 @@
-<p align="center">
-<img width="498" height="398" alt="mmM1IvQTEaO8nLVlGqEb" src="https://github.com/user-attachments/assets/50507e80-cebf-479f-a4a1-6f967c25002e" />
-</p>
 
+<p align="right">
+<img width="380" height="284" alt="Confused Astro Boy GIF" src="https://github.com/user-attachments/assets/9200d83e-1cb8-48e6-b4e3-488d5048646c" />
+ </p>
+ <p align="center">
+<img width="479" height="357" alt="Astro Boy Manga GIF" src="https://github.com/user-attachments/assets/9fae8edf-418c-4ef8-a478-2d020442e128" />
+</p>
 
 [![Github Badge](http://img.shields.io/badge/-Github-black?style=flat-square&logo=github&link=https://github.com/Defcon27/)](https://github.com/for-tristan) 
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/hemanthkollipara/)](https://www.linkedin.com/in/marwan-montaser-067054387/) 
