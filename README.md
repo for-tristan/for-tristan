@@ -2,7 +2,7 @@
 <p align="right">
 <img width="380" height="284" alt="Confused Astro Boy GIF" src="https://github.com/user-attachments/assets/9200d83e-1cb8-48e6-b4e3-488d5048646c" />
  </p>
- <p align="center">
+ <p align="left">
 <img width="479" height="357" alt="Astro Boy Manga GIF" src="https://github.com/user-attachments/assets/9fae8edf-418c-4ef8-a478-2d020442e128" />
 </p>
 
