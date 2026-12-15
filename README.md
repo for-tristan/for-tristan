@@ -1,4 +1,6 @@
-<img width="479" height="357" alt="Astro Boy Manga GIF" src="https://github.com/user-attachments/assets/ac6741c8-5fad-4013-a91a-103c6e191af8" />
+
+![Astro Boy](./assets/iNQ90bAg2bMlcoBq.gif)
+
 
 [![Github Badge](http://img.shields.io/badge/-Github-black?style=flat-square&logo=github&link=https://github.com/Defcon27/)](https://github.com/for-tristan) 
 [![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/hemanthkollipara/)](https://www.linkedin.com/in/marwan-montaser-067054387/) 
