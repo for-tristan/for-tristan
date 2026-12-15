@@ -1,5 +1,5 @@
 
-![Astro Boy](./assets/iNQ90bAg2bMlcoBq.gif)
+<img width="498" height="370" alt="Astro Boy" src="./assets/iNQ90bAg2bMlcoBq.gif" />
 
 
 [![Github Badge](http://img.shields.io/badge/-Github-black?style=flat-square&logo=github&link=https://github.com/Defcon27/)](https://github.com/for-tristan) 
