@@ -1,8 +1,8 @@
 
 <p align="center">
  
- <img width="350" height="255" alt="Patrick Bateman Smiling GIF by Giphy QA" src="https://github.com/user-attachments/assets/3196f35b-dbd1-4d0e-a635-91423c72ba0c" />
-<img width="500" height="226" alt="christian bale GIF by Maudit" src="https://github.com/user-attachments/assets/69715793-d5e5-4722-a060-f7ba3933c27c" />
+ <img  height="250" alt="Patrick Bateman Smiling GIF by Giphy QA" src="https://github.com/user-attachments/assets/3196f35b-dbd1-4d0e-a635-91423c72ba0c" />
+<img  height="250" alt="christian bale GIF by Maudit" src="https://github.com/user-attachments/assets/69715793-d5e5-4722-a060-f7ba3933c27c" />
 
 </p>
 
